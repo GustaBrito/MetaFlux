@@ -1,0 +1,27 @@
+.mensagem-metas {
+  color: #3d3363;
+}
+
+.meta-item {
+  border: 1px solid #ececf3;
+  border-radius: 12px;
+  padding: 12px;
+  display: grid;
+  gap: 8px;
+}
+
+.meta-item small {
+  display: block;
+  color: #6c6c80;
+}
+
+.btn-roxo {
+  background: var(--roxo-principal);
+  color: #fff;
+  border: 0;
+}
+
+.btn-roxo:hover {
+  background: #4a0d8d;
+  color: #fff;
+}

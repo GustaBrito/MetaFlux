@@ -1,0 +1,11 @@
+﻿.cartao-estimativa {
+  border: 0;
+  background: linear-gradient(120deg, #5f10b6, #7d2be2);
+  color: #fff;
+  box-shadow: 0 10px 28px rgba(95, 16, 182, 0.3);
+}
+
+.cartao-estimativa h3,
+.cartao-estimativa small {
+  margin: 0;
+}

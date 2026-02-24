@@ -1,0 +1,14 @@
+﻿.cartao-saldo {
+  border: 0;
+  box-shadow: 0 8px 24px rgba(35, 8, 69, 0.08);
+}
+
+.cartao-saldo small {
+  color: #7a7a8c;
+}
+
+.cartao-saldo h2 {
+  margin: 0;
+  color: var(--roxo-principal);
+  font-weight: 700;
+}

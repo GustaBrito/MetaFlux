@@ -1,0 +1,15 @@
+﻿.btn-roxo {
+  background: var(--roxo-principal);
+  color: #fff;
+  border: 0;
+}
+
+.btn-roxo:hover {
+  background: #4a0d8d;
+  color: #fff;
+}
+
+.mensagem-perfil {
+  color: #3d3363;
+  margin: 0;
+}

@@ -1,0 +1,30 @@
+﻿services:
+  postgres:
+    image: postgres:17
+    container_name: metaflux-postgres
+    environment:
+      POSTGRES_DB: metaflux
+      POSTGRES_USER: metaflux
+      POSTGRES_PASSWORD: metaflux
+    ports:
+      - "5433:5432"
+    volumes:
+      - metaflux_postgres_data:/var/lib/postgresql/data
+
+  backend:
+    image: mcr.microsoft.com/dotnet/sdk:10.0
+    container_name: metaflux-api
+    working_dir: /app
+    volumes:
+      - ./backend:/app
+    command: ["dotnet", "run", "--project", "src/Metaflux.Api/Metaflux.Api.csproj", "--urls", "http://0.0.0.0:8080"]
+    environment:
+      ASPNETCORE_ENVIRONMENT: Development
+      ConnectionStrings__PostgreSql: Host=postgres;Port=5432;Database=metaflux;Username=metaflux;Password=metaflux
+    ports:
+      - "8080:8080"
+    depends_on:
+      - postgres
+
+volumes:
+  metaflux_postgres_data:

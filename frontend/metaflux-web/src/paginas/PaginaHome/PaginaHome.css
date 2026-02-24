@@ -1,0 +1,258 @@
+﻿.home-metaflux {
+  min-height: 100vh;
+  background: var(--fundo-app);
+  padding-bottom: 96px;
+}
+
+.topo-roxo {
+  background: linear-gradient(180deg, #8b0fd4 0%, #7709c1 100%);
+  color: #ffffff;
+  padding: 22px 18px 24px;
+  border-bottom-left-radius: 0;
+  border-bottom-right-radius: 0;
+}
+
+.topo-linha {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.avatar-acao {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  border: 0;
+  background: rgba(255, 255, 255, 0.18);
+  color: #fff;
+  font-weight: 700;
+}
+
+.topo-icones {
+  display: flex;
+  gap: 12px;
+}
+
+.icone-topo {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  background: transparent;
+  color: #fff;
+}
+
+.saudacao {
+  margin: 20px 0 0;
+  font-size: 33px;
+  font-weight: 700;
+  line-height: 1.1;
+}
+
+.bloco-conta {
+  background: #fff;
+  margin: 0;
+  padding: 16px;
+  border-bottom: 1px solid var(--borda-suave);
+}
+
+.conta-cabecalho {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 33px;
+  font-weight: 700;
+}
+
+.seta {
+  color: #7e7e8a;
+}
+
+.saldo-valor {
+  margin: 6px 0 18px;
+  font-size: 28px;
+  font-weight: 700;
+}
+
+.atalhos-horizontais {
+  display: flex;
+  gap: 14px;
+  overflow-x: auto;
+  padding-bottom: 8px;
+}
+
+.atalho-item {
+  border: 0;
+  background: transparent;
+  min-width: 76px;
+  display: grid;
+  justify-items: center;
+  gap: 8px;
+  color: #1a1a1f;
+}
+
+.atalho-icone {
+  width: 66px;
+  height: 66px;
+  border-radius: 50%;
+  background: #f1f1f6;
+  display: grid;
+  place-items: center;
+  font-size: 24px;
+}
+
+.atalho-rotulo {
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.meus-cartoes {
+  margin-top: 16px;
+  width: 100%;
+  border: 0;
+  border-radius: 12px;
+  background: #f1f1f6;
+  padding: 14px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 700;
+}
+
+.carrossel-blocos {
+  margin-top: 16px;
+  display: flex;
+  gap: 12px;
+  overflow-x: auto;
+}
+
+.promo-bloco {
+  min-width: 220px;
+  background: #f3f3f7;
+  border-radius: 14px;
+  padding: 16px;
+}
+
+.promo-bloco p {
+  margin: 0 0 4px;
+  color: #5f5f70;
+  font-size: 13px;
+}
+
+.promo-bloco strong {
+  font-size: 18px;
+}
+
+.secao-lista {
+  margin-top: 10px;
+  background: #fff;
+  padding: 16px;
+}
+
+.titulo-secao-linha {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.titulo-secao-linha h2 {
+  margin: 0;
+  font-size: 18px;
+}
+
+.titulo-secao-linha button {
+  border: 0;
+  background: transparent;
+  color: #820ad1;
+  font-weight: 700;
+}
+
+.mensagem-home {
+  margin: 0 0 8px;
+  color: #5f5f70;
+}
+
+@media (min-width: 768px) {
+  .home-metaflux {
+    padding: 18px 18px 116px;
+  }
+
+  .topo-roxo,
+  .bloco-conta,
+  .secao-lista {
+    max-width: 1024px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .topo-roxo {
+    border-radius: 24px 24px 0 0;
+    padding: 24px 24px 28px;
+  }
+
+  .saudacao,
+  .conta-cabecalho {
+    font-size: 36px;
+  }
+
+  .bloco-conta {
+    border-radius: 0 0 24px 24px;
+    border: 1px solid var(--borda-suave);
+    border-top: 0;
+    margin-bottom: 18px;
+    padding: 20px 24px;
+  }
+
+  .secao-lista {
+    border: 1px solid var(--borda-suave);
+    border-radius: 20px;
+    padding: 20px 24px;
+    margin-top: 0;
+  }
+
+  .carrossel-blocos {
+    overflow: visible;
+  }
+
+  .promo-bloco {
+    flex: 1;
+    min-width: 0;
+  }
+}
+
+@media (min-width: 1024px) {
+  .home-metaflux {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 22px 24px 122px;
+    display: grid;
+    grid-template-columns: 1.15fr 0.85fr;
+    grid-template-areas:
+      "topo topo"
+      "conta lista";
+    gap: 18px;
+    align-content: start;
+  }
+
+  .topo-roxo,
+  .bloco-conta,
+  .secao-lista {
+    max-width: none;
+    margin: 0;
+  }
+
+  .topo-roxo {
+    grid-area: topo;
+  }
+
+  .bloco-conta {
+    grid-area: conta;
+    margin-bottom: 0;
+  }
+
+  .secao-lista {
+    grid-area: lista;
+    height: fit-content;
+  }
+}

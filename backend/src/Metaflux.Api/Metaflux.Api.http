@@ -1,0 +1,49 @@
+﻿@baseUrl = http://localhost:8080/api
+@email = tester.metaflux.local
+@senha = 123456
+@usuarioId = 00000000-0000-0000-0000-000000000000
+@token = 
+
+### Registrar usuario
+POST {{baseUrl}}/autenticacao/registrar
+Content-Type: application/json
+
+{
+  "nome": "Usuario Teste",
+  "email": "{{email}}",
+  "senha": "{{senha}}"
+}
+
+### Entrar
+POST {{baseUrl}}/autenticacao/entrar
+Content-Type: application/json
+
+{
+  "email": "{{email}}",
+  "senha": "{{senha}}"
+}
+
+### Criar lancamento
+POST {{baseUrl}}/lancamentos
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "usuarioId": "{{usuarioId}}",
+  "tipo": "Receita",
+  "valor": 1999.90,
+  "data": "2026-02-17",
+  "descricao": "Receita principal",
+  "categoriaId": "11111111-1111-1111-1111-111111111111",
+  "contaId": "22222222-2222-2222-2222-222222222222",
+  "ehRecorrente": false,
+  "recorrenciaId": null
+}
+
+### Listar lancamentos por mes (escopo)
+GET {{baseUrl}}/lancamentos?usuarioId={{usuarioId}}&mes=2026-02
+Authorization: Bearer {{token}}
+
+### Resumo mensal por mes (escopo)
+GET {{baseUrl}}/resumo-mensal?usuarioId={{usuarioId}}&mes=2026-02
+Authorization: Bearer {{token}}

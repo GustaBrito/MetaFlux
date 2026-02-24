@@ -1,0 +1,48 @@
+﻿.lista-lancamentos {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 10px;
+}
+
+.item-lancamento {
+  border: 1px solid #ececf3;
+  border-radius: 12px;
+  padding: 11px 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  background: #fff;
+}
+
+.acoes-lancamento {
+  display: grid;
+  justify-items: end;
+  gap: 6px;
+}
+
+.item-lancamento strong {
+  display: block;
+  font-size: 14px;
+}
+
+.item-lancamento small {
+  color: #787888;
+}
+
+.valor-positivo {
+  color: #0a8b3c;
+  font-weight: 700;
+}
+
+.valor-negativo {
+  color: #c83343;
+  font-weight: 700;
+}
+
+.lista-vazia {
+  color: #6c6c80;
+  margin: 0;
+}

@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Metaflux.Api/Metaflux.Api.csproj" />
+    <Project Path="src/Metaflux.Aplicacao/Metaflux.Aplicacao.csproj" />
+    <Project Path="src/Metaflux.Dominio/Metaflux.Dominio.csproj" />
+    <Project Path="src/Metaflux.Infraestrutura/Metaflux.Infraestrutura.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Metaflux.TestesIntegracao/Metaflux.TestesIntegracao.csproj" />
+    <Project Path="tests/Metaflux.TestesUnidade/Metaflux.TestesUnidade.csproj" />
+  </Folder>
+</Solution>
